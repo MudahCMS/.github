@@ -4,7 +4,7 @@
 
 - **Official Website:** [https://mudahcms.github.io/](https://mudahcms.github.io/)
 - **Main Repository:** [dhiyafaris/MudahCMS](https://github.com/dhiyafaris/MudahCMS)
-- **Latest Release:** [Download cPanel ZIP]([https://github.com/dhiyafaris/MudahCMS/releases/tag/v1.1.2](https://github.com/dhiyafaris/MudahCMS/releases/latest))
+- **Latest Release:** [Download cPanel ZIP](https://github.com/dhiyafaris/MudahCMS/releases/latest)
 - **Documentation:** [Features](https://github.com/dhiyafaris/MudahCMS/blob/main/docs/FEATURES.md) | [cPanel Install Guide](https://github.com/dhiyafaris/MudahCMS/blob/main/docs/CPANEL-INSTALL.md)
 
 ## Key Highlights
